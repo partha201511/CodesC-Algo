@@ -1,0 +1,6 @@
+You are tasked to create a student management. Store the roll name cg.give three option to user.
+1) if the user press 1,enter new student data and insett into existing container.
+
+2) if student presses 2 search by a roll,
+
+3) if press 3 print all data  descending order basend on roll, for this task note that u cannot use any type of sorting.if press 4 terminate the p!!rogramme

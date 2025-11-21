@@ -1,0 +1,12 @@
+#Movie management system 
+1.Add a movie (Auto-generates an ID, takes title and number of copies as input)
+
+2.Remove a movie (Removes a movie by ID)
+
+3.List all movies
+
+4.Rent a movie (Decreases available copies)
+
+5.Return a movie (Increases available copies)
+
+6.Exit the system
